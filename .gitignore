@@ -46,3 +46,4 @@ Thumbs.db
 # Fake API runtime data
 server/db.local.json
 .vercel
+.env*
