@@ -2,7 +2,7 @@
 
 Consola web de operaciones para el administrador de tienda: monitoreo en tiempo real de la flota de carritos inteligentes (US11) y gestión del catálogo con pesos nominales y tolerancias (US13). Construida con Angular 22, TypeScript y Angular Material, a partir de los mock-ups del capítulo 5 del informe.
 
-## Funcionalidades del Sprint 1
+## Funcionalidades
 
 | Vista | Ruta | User Story |
 | :--- | :--- | :--- |
@@ -12,6 +12,7 @@ Consola web de operaciones para el administrador de tienda: monitoreo en tiempo 
 | Detalle del carrito, discrepancia de peso y desbloqueo con PIN | `/carts/:id` | US11 |
 | Alertas por tipo (geocerca, peso, RFID, dispositivos) | `/alerts` | US11 |
 | Catálogo, edición de tolerancias y alta de productos | `/catalog` | US13 |
+| Cambio de idioma ES / EN en toda la consola (Sprint 2) | Barra superior e inicio de sesión | US11 |
 
 Las vistas de monitoreo se refrescan cada 5 segundos.
 
